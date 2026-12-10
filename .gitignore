@@ -1,4 +1,6 @@
 .env
+.env.local
+.env.*.local
 runtime/*.json
 node_modules/
 *.log

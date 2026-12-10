@@ -1,0 +1,51 @@
+{
+  "_note": "Map each YXCHUB productId:plan to its Ventra SKU (product_id). Find SKU IDs at panel.ventra.gg — run GET /products via the admin route once your VENTRA_API_KEY is set.",
+  "rust-disconnect-external": {
+    "day":   "VENTRA_SKU_HERE",
+    "week":  "VENTRA_SKU_HERE",
+    "month": "VENTRA_SKU_HERE"
+  },
+  "rust-disconnect-internal": {
+    "day":   "VENTRA_SKU_HERE",
+    "week":  "VENTRA_SKU_HERE",
+    "month": "VENTRA_SKU_HERE"
+  },
+  "rust-ketamine-external": {
+    "day":   "VENTRA_SKU_HERE",
+    "week":  "VENTRA_SKU_HERE",
+    "month": "VENTRA_SKU_HERE"
+  },
+  "mc-krypton-client": {
+    "lifetime": "VENTRA_SKU_HERE",
+    "month":    "VENTRA_SKU_HERE"
+  },
+  "visual-client": {
+    "lifetime": "VENTRA_SKU_HERE",
+    "month":    "VENTRA_SKU_HERE"
+  },
+  "apex-disconnect-external": {
+    "day":   "VENTRA_SKU_HERE",
+    "week":  "VENTRA_SKU_HERE",
+    "month": "VENTRA_SKU_HERE"
+  },
+  "arc-raiders-ketamine-external": {
+    "day":   "VENTRA_SKU_HERE",
+    "week":  "VENTRA_SKU_HERE",
+    "month": "VENTRA_SKU_HERE"
+  },
+  "wardogs-disconnect-external": {
+    "day":   "VENTRA_SKU_HERE",
+    "week":  "VENTRA_SKU_HERE",
+    "month": "VENTRA_SKU_HERE"
+  },
+  "robrun-disconnect-external": {
+    "day":   "VENTRA_SKU_HERE",
+    "week":  "VENTRA_SKU_HERE",
+    "month": "VENTRA_SKU_HERE"
+  },
+  "fortnite-disconnect-external": {
+    "day":   "VENTRA_SKU_HERE",
+    "week":  "VENTRA_SKU_HERE",
+    "month": "VENTRA_SKU_HERE"
+  }
+}
