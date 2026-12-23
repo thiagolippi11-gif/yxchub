@@ -1,5 +1,5 @@
 // Everything people read on the site lives here. Edit this file, push, and Vercel rebuilds the pages.
-export const DISCORD = 'https://discord.gg/XWV4sQSTh';
+export const DISCORD = 'https://discord.gg/yxc';
 export const SITE = 'https://yxc.world';
 
 // status: Not announced, Operational, Updating, Degraded or Offline
