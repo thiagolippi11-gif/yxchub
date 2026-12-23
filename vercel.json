@@ -1,7 +1,15 @@
 {
   "version": 2,
-  "rewrites": [
-    { "source": "/api/(.*)", "destination": "/api/$1" }
+  "framework": null,
+  "buildCommand": "npm run build",
+  "outputDirectory": "public",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/products", "destination": "/packs", "permanent": false },
+    { "source": "/status", "destination": "/packs", "permanent": false },
+    { "source": "/tutorials", "destination": "/guides", "permanent": false },
+    { "source": "/partners/media", "destination": "/partners#creators", "permanent": false }
   ],
   "headers": [
     {
@@ -11,6 +19,10 @@
         { "key": "Access-Control-Allow-Methods", "value": "GET,POST,OPTIONS" },
         { "key": "Access-Control-Allow-Headers", "value": "Content-Type,Authorization,x-admin-secret" }
       ]
+    },
+    {
+      "source": "/(fonts|img)/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }]
     }
   ]
 }

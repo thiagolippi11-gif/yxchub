@@ -4,3 +4,4 @@
 runtime/*.json
 node_modules/
 *.log
+public/

@@ -18,7 +18,8 @@ lib/
   products.js              ← product catalog & prices (edit this)
   kv.js                    ← database helpers
   deliver.js               ← Discord DM delivery logic
-checkout.js                ← drop into your HTML page
+checkout.js                ← checkout popup, not connected yet
+site/                      ← the website
 vercel.json
 package.json
 .env.example               ← copy to .env.local and fill in
@@ -92,8 +93,8 @@ curl -X POST https://your-url.vercel.app/api/admin/add-keys \
   -H "Content-Type: application/json" \
   -H "x-admin-secret: YOUR_ADMIN_SECRET" \
   -d '{
-    "productId": "rust-disconnect-external",
-    "plan": "month",
+    "productId": "windows-tune-up",
+    "plan": "lifetime",
     "keys": ["KEY-AAAA-BBBB-CCCC", "KEY-DDDD-EEEE-FFFF"]
   }'
 ```
@@ -102,26 +103,15 @@ Product IDs match the keys in `lib/products.js`.
 
 ---
 
-## Step 7 — Add checkout to your HTML page
+## Step 7: Edit the site
 
-In your HTML file, before `</body>` add:
+- Words, guides, packs and partner terms: `site/content.mjs`
+- Look and animations: `site/static/style.css` and `site/static/app.js`
+- Page layouts: `site/build.mjs`
 
-```html
-<script>
-  window.YXCHUB_API = 'https://your-project.vercel.app';
-</script>
-<script src="checkout.js"></script>
-```
+Run `npm run build` to create the pages in `public/`. Vercel does this for you on every push.
 
-Then for each product, add a Buy button:
-
-```html
-<button onclick="yxcBuy(
-  'rust-disconnect-external',
-  'Rust Disconnect (External)',
-  {'day':{'label':'1 Day','price':5},'week':{'label':'1 Week','price':15},'month':{'label':'1 Month','price':30}}
-)">Buy Now</button>
-```
+`checkout.js` is the old checkout popup. No page loads it yet. Connect it when the first pack has a price in `lib/products.js`.
 
 ---
 

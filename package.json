@@ -2,7 +2,12 @@
   "name": "yxchub-backend",
   "version": "1.0.0",
   "private": true,
-  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "node site/build.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
   "dependencies": {
     "@upstash/redis": "^1.34.0",
     "node-fetch": "^3.3.2"
