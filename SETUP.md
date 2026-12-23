@@ -105,9 +105,10 @@ Product IDs match the keys in `lib/products.js`.
 
 ## Step 7: Edit the site
 
-- Words, guides, packs and partner terms: `site/content.mjs`
+- Words, games, products, status and partner terms: `site/content.mjs`
 - Look and animations: `site/static/style.css` and `site/static/app.js`
 - Page layouts: `site/build.mjs`
+- Line artwork for each game: `site/art.mjs`
 
 Run `npm run build` to create the pages in `public/`. Vercel does this for you on every push.
 
