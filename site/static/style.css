@@ -98,7 +98,9 @@ a.cut:focus-visible{outline:0}a.cut:focus-visible::before{background:#fff}
 @keyframes rise{from{transform:translateY(110%)}}
 .hero .lead{margin-top:24px;max-width:38ch}
 .hero-art{display:grid;place-items:center}.hero-art img{width:min(100%,600px)}
-.hero.gl .hero-art img{opacity:0}
+.hero-art img{filter:drop-shadow(0 0 70px #ff1f3873) brightness(1.12)}
+.hero:not(.gl){background:radial-gradient(#ffffff14 1px,#0000 1.4px) 0 0/32px 32px}
+.hero.gl .hero-art img{opacity:0;filter:none}
 
 .band{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--line)}
 .band>div{display:flex;gap:16px;padding:30px 28px}.band>div+div{border-left:1px solid var(--line)}.band>div:first-child{padding-left:0}
